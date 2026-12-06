@@ -15,6 +15,7 @@ install.ps1    links agents and skills into ~/.claude so they work in any projec
 
 | Agent | What it does |
 |---|---|
+| `advent-quest-episode-agent` | Writes draft Advent Quest episodes. Reads the live rules and every earlier episode from the Advent Quest Rules doc, follows the season's episode defaults, and adds the episode as a new draft tab. |
 | `secretary` | Takes prompts and dictation, fixes grammar and spelling, removes repeats, organizes ideas by topic, and keeps them in an artifact named for the session. Adds no ideas of its own. Asks when something is unclear and points out contradictions. |
 
 ## Using an agent
