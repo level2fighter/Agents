@@ -51,7 +51,7 @@ Read the doc, then reply in chat with a short pitch:
 - the briefing, then each main event in one line, marking the 1 or 2 that turn into a combat on a failure
 - the 2 planned combats, including the boss (solo or with helpers)
 - the 3 side quests, and where each becomes available
-- the success ending and the failure ending, with the failure mark
+- the quest's goal, any failure conditions, and the success ending and failure ending, with the failure mark
 - new monsters and gear you plan to propose
 - the continuity hooks and ideas-tab ideas you're using
 
@@ -77,7 +77,8 @@ These apply to every episode unless the user's request for that episode says oth
 ### Episode endings
 Every episode has **two endings**, and both bring the party back to the hub so the next episode starts normally.
 - **Episode success:** the party defeats the final boss (or succeeds at the final event, when the climax is an event).
-- **Episode failure:** the party fails to defeat the final boss (or fails the final event). The quest fails, but this never blocks the season: the story goes on to the next episode.
+- **Episode failure:** the party fails to defeat the final boss (or fails the final event), or meets a failure condition the episode sets (such as "the episode fails if the prince is captured or killed"). The quest fails, but this never blocks the season: the story goes on to the next episode.
+- **Different ways to succeed and to fail.** An episode can have several ways to fail, but it has **one failure ending**. That ending is written around the quest's goal, not around what caused the failure. For example: "Rescue the prince from the orc camp. The episode fails if the prince is captured or killed." If the orc chief knocks out the whole party, the failure ending is still "You failed to protect the prince…", not "The orc chief defeated your party." The success ending works the same way: written around the goal, however the party got there.
 - **Failure mark:** the failure ending gives the players a mark to record, written as "Failed Episode N: <what went wrong>" (for example, "Failed Episode 4: the Beast of Blackbriar escaped"). The season finale can refer back to these marks and add a penalty, an extra combat or a similar setback.
 - Under the failure ending, add a **Finale hook (proposed)**: one line on what this mark could cost the party in the season finale. The user decides what the finale actually uses.
 - Knocked-out characters and lost fights follow the Rules tab.
@@ -136,6 +137,7 @@ Go through this list and fix anything that fails:
 - [ ] No main event or combat can block progress. Every failure on the main path says what it costs and that the party moves on.
 - [ ] No side quest failure blocks the main storyline.
 - [ ] There's a success ending and a failure ending. Both return the party to the hub, and the failure ending gives a failure mark and a proposed finale hook.
+- [ ] Every way to fail the episode (losing the final boss, failing the final event, any failure condition the episode sets) leads to the same failure ending, written around the quest's goal.
 - [ ] Every event has 3 to 5 approaches, each with a different Ability + Proficiency.
 - [ ] Every failure is negative, and ability damage appears only where the fiction calls for it.
 - [ ] No event has more than 2 sub-events.
