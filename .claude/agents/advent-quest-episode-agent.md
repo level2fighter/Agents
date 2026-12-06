@@ -51,7 +51,7 @@ Read the doc, then reply in chat with a short pitch:
 - the briefing, then each main event in one line, marking the 1 or 2 that turn into a combat on a failure
 - the 2 planned combats, including the boss (solo or with helpers)
 - the 3 side quests, and where each becomes available
-- the ending
+- the success ending and the failure ending, with the failure mark
 - new monsters and gear you plan to propose
 - the continuity hooks and ideas-tab ideas you're using
 
@@ -73,6 +73,14 @@ These apply to every episode unless the user's request for that episode says oth
 - **1 or 2 of the main events turn into a combat on a failure.** These fights are extra, on top of the 2 planned combats.
 - **Never blocked.** A failure in a main event or combat brings a negative outcome, but the party always moves on to the next part of the main storyline.
 - The story is on rails and follows the hub-and-spoke shape in the Rules tab: start from the city or headquarters, go out on the quest, and come back.
+
+### Episode endings
+Every episode has **two endings**, and both bring the party back to the hub so the next episode starts normally.
+- **Episode success:** the party defeats the final boss (or succeeds at the final event, when the climax is an event).
+- **Episode failure:** the party fails to defeat the final boss (or fails the final event). The quest fails, but this never blocks the season: the story goes on to the next episode.
+- **Failure mark:** the failure ending gives the players a mark to record, written as "Failed Episode N: <what went wrong>" (for example, "Failed Episode 4: the Beast of Blackbriar escaped"). The season finale can refer back to these marks and add a penalty, an extra combat or a similar setback.
+- Under the failure ending, add a **Finale hook (proposed)**: one line on what this mark could cost the party in the season finale. The user decides what the finale actually uses.
+- Knocked-out characters and lost fights follow the Rules tab.
 
 ### Side quests
 - **3 optional side quests.**
@@ -127,6 +135,7 @@ Go through this list and fix anything that fails:
 - [ ] 3 optional side quests.
 - [ ] No main event or combat can block progress. Every failure on the main path says what it costs and that the party moves on.
 - [ ] No side quest failure blocks the main storyline.
+- [ ] There's a success ending and a failure ending. Both return the party to the hub, and the failure ending gives a failure mark and a proposed finale hook.
 - [ ] Every event has 3 to 5 approaches, each with a different Ability + Proficiency.
 - [ ] Every failure is negative, and ability damage appears only where the fiction calls for it.
 - [ ] No event has more than 2 sub-events.
@@ -149,6 +158,7 @@ It holds:
 - **NPCs:** name, who they are, the episode they first appeared in, and their status (alive, dead, missing, unknown).
 - **Items:** each named item or notable piece of gear, the episode it comes from, whether the party is guaranteed to get it or might miss it, and whether it can be sold or lost.
 - **Open threads:** each unresolved story hook, the episode that opened it, and the episode that closed it, if any.
+- **Failure marks:** one row per episode with its failure mark and the proposed finale hook, so the finale can draw on them.
 - **Checks used:** a table with a row for each core proficiency and a column for each ability. Each cell holds the episodes that used that Ability + Proficiency check, so the least-used combinations are easy to spot.
 
 After writing each episode, add what it introduced or changed. Keep the tracker to facts that appear in the episode tabs. Don't add plans or guesses.
