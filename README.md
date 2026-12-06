@@ -8,7 +8,7 @@ Custom Claude Code agents and skills.
 .claude/
   agents/      one .md file per agent (YAML frontmatter + system prompt)
   skills/      one folder per skill, each with a SKILL.md
-install.ps1    copies agents and skills into ~/.claude so they work in any project
+install.ps1    links agents and skills into ~/.claude so they work in any project
 ```
 
 ## Agents
@@ -21,7 +21,7 @@ install.ps1    copies agents and skills into ~/.claude so they work in any proje
 
 **Inside this repo:** the agents in `.claude/agents/` are picked up automatically.
 
-**Everywhere:** run `./install.ps1` once (and again after changes) to copy them to `~/.claude/agents` and `~/.claude/skills`.
+**Everywhere:** run `./install.ps1` once. It links `~/.claude/agents` to this repo's agents folder and links each skill folder into `~/.claude/skills`, so edits here apply in every Claude Code session right away. New agents need nothing more. Re-run it after adding a new skill.
 
 **As the whole session** (best for the Secretary, since it keeps one document across many turns):
 
